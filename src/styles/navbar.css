@@ -3,9 +3,9 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #ffffff; /* Fondo blanco limpio */
+  background-color: #ffffff; 
   padding: 0.8rem 3rem;
-  border-bottom: 1px solid #e0e0e0; /* Línea sutil */
+  border-bottom: 1px solid #e0e0e0; 
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
   position: fixed;
   width: 100%;
@@ -14,7 +14,6 @@
   font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
-/* Logo */
 .navbar-logo img {
   height: 45px;
   width: auto;
@@ -26,7 +25,7 @@
   transform: scale(1.05);
 }
 
-/* Enlaces */
+
 .navbar-links {
   list-style: none;
   display: flex;
@@ -47,8 +46,6 @@
   position: relative;
   transition: color 0.3s ease;
 }
-
-/* Subrayado elegante al pasar el ratón */
 .navbar-links a::after {
   content: "";
   position: absolute;
@@ -56,7 +53,7 @@
   bottom: -4px;
   width: 0;
   height: 2px;
-  background-color: #0a66c2; /* Azul corporativo sobrio */
+  background-color: #0a66c2; 
   transition: width 0.3s ease;
 }
 
@@ -68,7 +65,6 @@
   width: 100%;
 }
 
-/* Adaptabilidad (móviles y tablets) */
 @media (max-width: 768px) {
   .navbar {
     flex-direction: column;
@@ -87,4 +83,42 @@
     display: block;
     width: 100%;
   }
+}
+
+
+.navbar-links .dropdown {
+  position: relative;
+  cursor: pointer;
+}
+.navbar-links .dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #fff; /* color de fondo */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  min-width: 150px;
+  z-index: 10;
+}
+
+.navbar-links .dropdown-menu li {
+  padding: 10px 15px;
+}
+
+
+.navbar-links .dropdown-menu li a {
+  text-decoration: none;
+  color: #333;
+}
+
+.navbar-links .dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+
+.navbar-links .dropdown-menu li:hover {
+  background-color: #f0f0f0;
 }

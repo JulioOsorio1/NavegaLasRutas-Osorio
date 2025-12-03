@@ -1,11 +1,11 @@
 import React from "react";
-import "../styles/contacto.css";
+import "../styles/nosotros.css";
 
 const Contacto = () => {
   return (
-    <div className="contacto-container">
+    <div className="nosotros-container">
       <h1>Contacta Con Nosotros</h1>
-      <div className="contacto-info">
+      <div className="">
         <p> Ubicación: Ávila, España</p>
         <p> Teléfono: +34 9999999</p>
       </div>

@@ -1,8 +1,17 @@
 import React from "react";
-import "../styles/animales.css";
+import "../styles/nosotros.css";
+import ItemListContainer from "./ItemListContainer";
 
 const Animales = () => {
-  return <div className="animales-container">Ejemplares ... Próximamente</div>;
+  return (
+    <>
+      <div className="nosotros-container">
+        <h1>Nuestros ejemplares</h1>
+        <p>Contamos con la mejor genetica del mercado.</p>
+      </div>
+      <ItemListContainer />
+    </>
+  );
 };
 
 export default Animales;

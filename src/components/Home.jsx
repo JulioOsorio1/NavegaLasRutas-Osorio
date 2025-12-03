@@ -1,14 +1,12 @@
 import React from "react";
-import ItemListContainer from "./ItemListContainer.jsx";
-
-function Home({ mensaje }) {
+import "../styles/nosotros.css";
+const Home = () => {
   return (
-    <div>
-      <h1>Bienvenido a Home</h1>
-      {/* Pasamos la prop mensaje al componente ItemListContainer */}
-      <ItemListContainer mensaje={mensaje} />
+    <div className="nosotros-container">
+      <h1>HOLA,BIENVENIDOS A MI FINCA GANADERA.</h1>
+      <p>Proximamente ...</p>
     </div>
   );
-}
+};
 
 export default Home;
